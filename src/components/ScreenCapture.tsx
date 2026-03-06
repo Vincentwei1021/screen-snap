@@ -55,6 +55,7 @@ export default function ScreenCapture() {
 
   return (
     <section id="capture" className="px-4 py-12 sm:px-6 sm:py-16">
+      <h2 className="sr-only">Website Screenshot Capture Tool</h2>
       <div className="mx-auto max-w-4xl">
         {/* Input row */}
         <div className="flex gap-3">
