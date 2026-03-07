@@ -46,7 +46,7 @@ const webAppSchema = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "ScreenSnapAI",
-  url: "https://screensnapai.dev",
+  url: "https://screenshot.toolboxlite.com",
   description:
     "Free online website screenshot generator. Capture any webpage as a high-quality PNG image with custom viewport widths and full-page mode.",
   applicationCategory: "UtilityApplication",
