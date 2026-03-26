@@ -4,7 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Blog | ScreenSnapAI",
+  title: "Blog | ScreenSnap",
   description: "Guides on website screenshots, visual testing tools, and documentation workflows for developers and designers.",
   alternates: { canonical: "/blog" },
 };

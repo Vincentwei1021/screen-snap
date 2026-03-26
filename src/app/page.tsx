@@ -4,6 +4,7 @@ import ScreenCapture from "@/components/ScreenCapture";
 import HowTo from "@/components/HowTo";
 import FAQ from "@/components/FAQ";
 import Footer from "@/components/Footer";
+import DevToolsNav from "@/components/DevToolsNav";
 
 /* ── FAQ data (shared between component + JSON-LD) ── */
 const faqItems = [
@@ -29,7 +30,7 @@ const faqItems = [
   },
   {
     q: "Can I screenshot password-protected pages?",
-    a: "No. ScreenSnapAI can only capture publicly accessible pages. Pages behind logins, paywalls, or authentication cannot be reached.",
+    a: "No. ScreenSnap can only capture publicly accessible pages. Pages behind logins, paywalls, or authentication cannot be reached.",
   },
   {
     q: "What format are the screenshots?",
@@ -45,7 +46,7 @@ const faqItems = [
 const webAppSchema = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
-  name: "ScreenSnapAI",
+  name: "ScreenSnap",
   url: "https://screenshot.toolboxlite.com",
   description:
     "Free online website screenshot generator. Capture any webpage as a high-quality PNG image with custom viewport widths and full-page mode.",
@@ -75,7 +76,7 @@ const howToSchema = {
   "@type": "HowTo",
   name: "How to Take a Website Screenshot Online for Free",
   description:
-    "Follow these simple steps to capture a high-quality screenshot of any website using ScreenSnapAI \u2014 a free online screenshot tool.",
+    "Follow these simple steps to capture a high-quality screenshot of any website using ScreenSnap \u2014 a free online screenshot tool.",
   step: [
     {
       "@type": "HowToStep",
@@ -93,7 +94,7 @@ const howToSchema = {
       text: "Click the Capture button. Our server renders the page in a real browser and returns a pixel-perfect PNG screenshot you can download instantly.",
     },
   ],
-  tool: { "@type": "HowToTool", name: "ScreenSnapAI \u2014 Free Website Screenshot Generator" },
+  tool: { "@type": "HowToTool", name: "ScreenSnap \u2014 Free Website Screenshot Generator" },
 };
 
 export default function Home() {
@@ -150,11 +151,11 @@ export default function Home() {
         <section className="px-4 py-12 sm:px-6 sm:py-16">
           <div className="mx-auto max-w-3xl text-center">
             <h2 className="text-3xl font-bold tracking-tight text-gray-900">
-              About ScreenSnapAI
+              About ScreenSnap
             </h2>
             <div className="mt-4 space-y-4 text-gray-600 leading-relaxed text-left sm:text-center">
               <p>
-                <strong>ScreenSnapAI</strong> is a <strong>free screenshot tool online</strong>{" "}
+                <strong>ScreenSnap</strong> is a <strong>free screenshot tool online</strong>{" "}
                 that lets you capture pixel-perfect images of any website. Whether you need a
                 quick snapshot for a presentation, a full-page capture for documentation, or a
                 mobile preview for responsive design testing \u2014 our{" "}
@@ -167,7 +168,7 @@ export default function Home() {
                 high-quality <strong>PNG screenshot</strong> with no watermarks or compression.
               </p>
               <p>
-                Unlike browser extensions that only capture your own screen, ScreenSnapAI works
+                Unlike browser extensions that only capture your own screen, ScreenSnap works
                 entirely server-side. Just paste a URL and get a screenshot \u2014 no installs, no
                 sign-ups, no tracking. It\u0027s the fastest way to{" "}
                 <strong>screenshot any website free</strong> from any device.
@@ -175,6 +176,7 @@ export default function Home() {
             </div>
           </div>
         </section>
+        <DevToolsNav currentSlug="screen-snap" />
       </main>
       <Footer />
 
