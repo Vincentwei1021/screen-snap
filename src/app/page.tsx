@@ -1,3 +1,4 @@
+import AdBanner from "@/components/AdBanner";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import ScreenCapture from "@/components/ScreenCapture";
@@ -103,6 +104,7 @@ export default function Home() {
       <Header />
       <main>
         <Hero />
+        <AdBanner className="mx-auto max-w-5xl px-4 py-4" />
         <ScreenCapture />
         <HowTo />
 
@@ -177,6 +179,7 @@ export default function Home() {
           </div>
         </section>
         <DevToolsNav currentSlug="screen-snap" />
+        <AdBanner className="mx-auto max-w-5xl px-4 py-6" />
       </main>
       <Footer />
 
